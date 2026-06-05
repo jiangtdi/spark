@@ -1,0 +1,19 @@
+# Large local datasets
+data/raw/
+data/processed/
+
+# Generated presentation materials
+ppt_materials/
+
+# Python runtime cache
+__pycache__/
+*.py[cod]
+
+# Local Spark/Hadoop metadata
+*.crc
+_SUCCESS
+
+# Local environment files
+.env
+.venv/
+venv/
